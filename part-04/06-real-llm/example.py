@@ -1,0 +1,6 @@
+# 예제 서버는 교과 최상위의 app.py입니다.
+from api import api_request
+provider = "openai"
+question = "이번 달 요금이 얼마나 늘었나요?"
+payload = {"question": question, "category": "요금", "provider": provider, "save": False}
+api_request("POST", "/api/answer", payload)
