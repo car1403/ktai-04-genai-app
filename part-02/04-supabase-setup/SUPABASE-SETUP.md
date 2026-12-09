@@ -90,7 +90,9 @@ Python은 `.env.example`이 아니라 `.env`를 읽습니다. 저장 후 새로 
 
 서버용 키는 DB에 대한 큰 권한이 있으므로 본인의 Python 실행 환경에서만 사용합니다. HTML·JavaScript·Git 저장소·채팅·실습 결과 캡처에 키를 넣지 않습니다. 제공 SQL은 RLS를 켜고 브라우저용 역할의 직접 접근을 제한합니다.
 
-## 3. 내가 작성한 SQL로 메모 테이블 생성
+## 3. 제공 SQL로 메모 테이블 생성
+
+SQL이 처음이면 [파일 복사 → SQL Editor → Run → 표 확인](../../DATABASE-SETUP.md#4-part-02-메모-테이블-만들기) 순서로 따라갑니다. 메뉴에서 할 일과 SQL 문장의 역할을 설명합니다.
 
 1. 현재 챕터의 sql/01-learning-notes.sql 파일을 엽니다.
 2. [SQL 파일](sql/01-learning-notes.sql)의 열·기본값을 읽습니다. 아래에서 Supabase에 실행합니다.
@@ -132,6 +134,7 @@ id의 기본값에는 gen_random_uuid(), created_at에는 now()가 보입니다.
 |---|---|
 | URL·키 누락 | 04 최상위 .env 파일과 정확한 변수 이름 |
 | Invalid API key | 같은 프로젝트의 Secret key 전체인지. DB 비밀번호·Publishable key가 아닌지 |
+| 올바른 Secret key인데 연결 생성부터 실패 | 과정 최상위에서 requirements 설치를 다시 실행해 supabase 2.16 이상인지 확인 |
 | 테이블 없음 | 프로젝트·public 스키마·SQL 전체 실행 여부 |
 | SDK 모듈 없음 | 04의 .venv와 requirements 설치 |
 | SQL은 성공했는데 Python 실패 | .env와 SDK 요청, 키 권한을 별도로 확인 |

@@ -22,3 +22,7 @@ Part 02의 Python SDK 프로그램은 FastAPI 주소를 호출하지 않습니�
 save=false면 새 상담을 저장하지 않습니다. few_shot=true이면 예시 조회를 위해 DB 연결이 필요합니다. 예시 0건은 기본 입력, DB 조회 실패는 503입니다. 모델 실패는 502, 모델 성공 뒤 저장만 실패하면 200과 storage_error를 반환하도록 직접 구현합니다.
 
 모델 SDK 요청은 llm.py에 직접 작성합니다. OpenAI·Gemini는 실제 API, Qwen·KT는 기존 Ollama 연결입니다. 키·모델 ID는 앞 과정에서 연결한 값을 재사용합니다.
+
+## Part 06 화면 주소
+
+[화면과 API 연결](part-06/WEB-BASICS.md)에서 주소별 역할을 봅니다. /는 처음 화면, /memo는 CRUD 화면, /chat은 LLM 질문, /history는 기록·예제 선택 화면입니다. 16~19단원에서 하나씩 추가하며 기존 /notes·/api/* JSON API는 그대로 사용합니다.

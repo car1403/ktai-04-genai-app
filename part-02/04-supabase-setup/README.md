@@ -16,6 +16,8 @@
 
 ## 준비
 
+DB와 SQL이 처음이면 [DB·SQL 준비 안내](../../DATABASE-SETUP.md)의 1~5절을 순서대로 따라갑니다. SQL 파일을 열어 놓는 것과 DB에서 실행하는 것은 다릅니다.
+
 [과정 환경 설정](../../SETUP.md)을 먼저 진행합니다. .venv와 .env는 과정 최상위에 하나씩 둡니다.
 
 Supabase는 [상세 설정](../../part-02/04-supabase-setup/SUPABASE-SETUP.md)을 완료합니다. learning_notes 테이블은 04단원에서 생성합니다.
@@ -59,3 +61,7 @@ load_dotenv()는 상위 04 .env를 읽습니다. get_client는 연결 도구를 
 connect_demo.py의 조회 대상을 id,title 두 열로 바꿔 실행하세요. 키 값은 출력하지 않습니다.
 
 원본을 한 번 실행한 다음 코드를 바꾸고 다시 실행합니다. [응용 과제](PRACTICE.md)에 바꿀 위치와 완료 조건이 있습니다. Part 마지막에는 [my-app 복습](../REVIEW.md)으로 연결합니다.
+
+## 학습 이동
+
+[이전 단계](../../part-01/03a-render-deploy/README.md) · [챕터 실행 기록](REVIEW.md) · [다음 실습 또는 Part 통합 복습](../05-create-read/README.md)

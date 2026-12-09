@@ -58,3 +58,7 @@ API 함수는 HTTP 입력을 받고 이 챕터의 db 함수를 호출해 그 반
 이 폴더의 db.py에 제목 목록을 반환하는 list_titles()를 직접 작성하세요. app.py에는 이 함수를 호출하는 GET /note-titles API를 추가하세요. 07단원의 함수 구조를 참고하되 현재 폴더의 두 파일 안에서 완성합니다.
 
 원본을 한 번 실행한 다음 코드를 바꾸고 다시 실행합니다. [응용 과제](PRACTICE.md)에 바꿀 위치와 완료 조건이 있습니다. Part 마지막에는 [my-app 복습](../REVIEW.md)으로 연결합니다.
+
+## 학습 이동
+
+[이전 단계](../../part-02/REVIEW.md) · [챕터 실행 기록](REVIEW.md) · [다음 실습 또는 Part 통합 복습](../09-input-and-errors/README.md)

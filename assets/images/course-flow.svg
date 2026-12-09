@@ -1,41 +1,42 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="470" viewBox="0 0 1200 470" role="img" aria-label="04의 다섯 단계: FastAPI, DB 직접 연결, API DB 통합, LLM, DB few-shot">
-<rect width="1200" height="470" fill="#eef4f8" />
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="450" viewBox="0 0 1440 450" role="img" aria-label="04 과정의 6파트 47시간 학습 흐름">
+<rect width="1440" height="450" fill="#eef4f8"/>
 <g fill="#16324b" font-family="Malgun Gothic, Apple SD Gothic Neo, sans-serif">
-<text x="32" y="65" font-size="30" font-weight="700">04 · 요청부터 DB·LLM·선택한 상담 재활용까지</text>
-<text x="32" y="108" font-size="20">총 40시간 · 5파트 · 같은 메모와 상담 데이터를 다음 단계로 연결합니다.</text>
-<rect x="32" y="150" width="208" height="220" rx="14" fill="white" stroke="#b7cbd6" />
-<text x="46" y="188" font-size="18" font-weight="700">Part 01 · FastAPI</text>
-<text x="46" y="234" dy="0" font-size="16">Swagger·임시 메모</text>
-<text x="46" y="234" dy="30" font-size="16">POST·GET·PUT</text>
-<text x="46" y="234" dy="60" font-size="16">입력 검사</text>
-<text x="46" y="344" font-size="17">6시간</text>
-<text x="244" y="260" font-size="20">→</text>
-<rect x="264" y="150" width="208" height="220" rx="14" fill="white" stroke="#b7cbd6" />
-<text x="278" y="188" font-size="18" font-weight="700">Part 02 · DB</text>
-<text x="278" y="234" dy="0" font-size="16">Supabase 상세 설정</text>
-<text x="278" y="234" dy="30" font-size="16">Python 직접 CRUD</text>
-<text x="278" y="234" dy="60" font-size="16">반환 행·ID 확인</text>
-<text x="278" y="344" font-size="17">8시간</text>
-<text x="476" y="260" font-size="20">→</text>
-<rect x="496" y="150" width="208" height="220" rx="14" fill="white" stroke="#b7cbd6" />
-<text x="510" y="188" font-size="18" font-weight="700">Part 03 · API+DB</text>
-<text x="510" y="234" dy="0" font-size="16">FastAPI → Supabase</text>
-<text x="510" y="234" dy="30" font-size="16">같은 메모 CRUD</text>
-<text x="510" y="234" dy="60" font-size="16">HTTP 상태 확인</text>
-<text x="510" y="344" font-size="17">6시간</text>
-<text x="708" y="260" font-size="20">→</text>
-<rect x="728" y="150" width="208" height="220" rx="14" fill="white" stroke="#b7cbd6" />
-<text x="742" y="188" font-size="18" font-weight="700">Part 04 · LLM</text>
-<text x="742" y="234" dy="0" font-size="16">실제 모델 연결</text>
-<text x="742" y="234" dy="30" font-size="16">질문·답변 저장</text>
-<text x="742" y="234" dy="60" font-size="16">웹·피드백</text>
-<text x="742" y="344" font-size="17">10시간</text>
-<text x="940" y="260" font-size="20">→</text>
-<rect x="960" y="150" width="208" height="220" rx="14" fill="white" stroke="#b7cbd6" />
-<text x="974" y="188" font-size="18" font-weight="700">Part 05 · few-shot</text>
-<text x="974" y="234" dy="0" font-size="16">선택한 상담 최대 2건</text>
-<text x="974" y="234" dy="30" font-size="16">예시 적용 전후 비교</text>
-<text x="974" y="234" dy="60" font-size="16">기능 확인·다음 05 RAG</text>
-<text x="974" y="344" font-size="17">10시간</text>
-<text x="32" y="426" font-size="19">Supabase 상세 설정은 Part 02 · 실제 모델은 Part 04부터 · pgvector는 다음 05 과정에서 사용</text>
+<text x="32" y="58" font-size="30" font-weight="700">04 · FastAPI·Supabase·LLM에서 웹 화면 연결까지</text>
+<text x="32" y="104" font-size="21">총 47시간 · 6파트 · 챕터 실행·수정 후 my-app에서 직접 통합하며 복습합니다.</text>
+<rect x="32" y="146" width="208" height="210" rx="14" fill="white" stroke="#b7cbd6"/>
+<text x="44" y="186" font-size="18" font-weight="700">Part 01 · FastAPI</text>
+<text x="44" y="234" font-size="16">첫 서버·Swagger</text>
+<text x="44" y="269" font-size="16">CRUD·Render 첫 배포</text>
+<text x="44" y="328" font-size="18">7시간</text>
+<text x="245" y="260" font-size="20">→</text>
+<rect x="264" y="146" width="208" height="210" rx="14" fill="white" stroke="#b7cbd6"/>
+<text x="276" y="186" font-size="18" font-weight="700">Part 02 · DB</text>
+<text x="276" y="234" font-size="16">Supabase·SQL 준비</text>
+<text x="276" y="269" font-size="16">Python CRUD·함수</text>
+<text x="276" y="328" font-size="18">8시간</text>
+<text x="477" y="260" font-size="20">→</text>
+<rect x="496" y="146" width="208" height="210" rx="14" fill="white" stroke="#b7cbd6"/>
+<text x="508" y="186" font-size="18" font-weight="700">Part 03 · API+DB</text>
+<text x="508" y="234" font-size="16">메모 API와 DB 연결</text>
+<text x="508" y="269" font-size="16">입력·오류 처리</text>
+<text x="508" y="328" font-size="18">6시간</text>
+<text x="709" y="260" font-size="20">→</text>
+<rect x="728" y="146" width="208" height="210" rx="14" fill="white" stroke="#b7cbd6"/>
+<text x="740" y="186" font-size="18" font-weight="700">Part 04 · LLM</text>
+<text x="740" y="234" font-size="16">실제 질문·답변·저장</text>
+<text x="740" y="269" font-size="16">기록 조회·예제 선택</text>
+<text x="740" y="328" font-size="18">10시간</text>
+<text x="941" y="260" font-size="20">→</text>
+<rect x="960" y="146" width="208" height="210" rx="14" fill="white" stroke="#b7cbd6"/>
+<text x="972" y="186" font-size="18" font-weight="700">Part 05 · Few-shot</text>
+<text x="972" y="234" font-size="16">DB 예제·문자열 구성</text>
+<text x="972" y="269" font-size="16">Python·API 통합</text>
+<text x="972" y="328" font-size="18">10시간</text>
+<text x="1173" y="260" font-size="20">→</text>
+<rect x="1192" y="146" width="208" height="210" rx="14" fill="white" stroke="#b7cbd6"/>
+<text x="1204" y="186" font-size="18" font-weight="700">Part 06 · 웹 화면</text>
+<text x="1204" y="234" font-size="16">메뉴·CRUD·LLM 질문</text>
+<text x="1204" y="269" font-size="16">기록·예제 선택 화면</text>
+<text x="1204" y="328" font-size="18">6시간</text>
+<text x="32" y="412" font-size="20">Part 02에서 DB·SQL 준비 · Part 04부터 실제 모델 · Part 06에서 화면 연결 · 다음 05 과정은 RAG</text>
 </g></svg>

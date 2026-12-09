@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="ko">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI 질문</title><link rel="stylesheet" href="/static/style.css">
+<script src="/static/common.js" defer></script>
+<script src="/static/chat.js" defer></script></head>
+<body>
+<!-- a의 href는 FastAPI에서 HTML을 반환하는 주소와 같습니다. -->
+<nav aria-label="화면 이동"><a href="/">처음</a><a href="/chat">AI 질문</a><a href="/history">대화 기록</a></nav>
+<main><h1>AI 질문</h1>
+<section><form id="chat-form">
+<label for="category">유형</label><select id="category"><option>요금</option><option>배송</option><option>계정</option></select>
+<label for="provider">제공사</label><select id="provider"><option value="openai">OpenAI</option><option value="gemini">Gemini</option><option value="qwen">Qwen</option><option value="kt">KT</option></select>
+<label for="question">질문</label><textarea id="question" maxlength="500" required>이번 달 요금을 알려 주세요.</textarea>
+<label for="evidence">이번 질문의 자료</label><textarea id="evidence" maxlength="4000">이번 달 요금은 35,000원입니다.</textarea>
+<label><input id="save" type="checkbox" checked> 대화 저장</label>
+
+<button id="send" type="submit">실제 모델에 질문</button></form>
+<p id="status" class="status" aria-live="polite"></p><pre id="answer"></pre>
+<button id="retry" type="button" hidden>같은 답변 저장 재시도</button></section>
+</main></body></html>

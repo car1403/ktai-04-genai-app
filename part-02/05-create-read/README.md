@@ -61,3 +61,7 @@ insert는 저장할 딕셔너리를 받고 select는 열을 고릅니다. result
 목록 조회에서 title·created_at만 가져오도록 바꾸고, 조회 개수를 3으로 제한하세요.
 
 원본을 한 번 실행한 다음 코드를 바꾸고 다시 실행합니다. [응용 과제](PRACTICE.md)에 바꿀 위치와 완료 조건이 있습니다. Part 마지막에는 [my-app 복습](../REVIEW.md)으로 연결합니다.
+
+## 학습 이동
+
+[이전 단계](../04-supabase-setup/README.md) · [챕터 실행 기록](REVIEW.md) · [다음 실습 또는 Part 통합 복습](../06-update-delete/README.md)

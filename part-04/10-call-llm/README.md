@@ -19,7 +19,7 @@
 
 이번 챕터는 모델만 직접 호출하므로 Supabase 연결과 FastAPI 서버가 필요하지 않습니다.
 
-실제 모델을 사용하는 파일의 provider는 openai·gemini·qwen·kt 중 자신의 연결로 맞춥니다. 키·모델 ID는 01~03의 설정을 사용합니다.
+실제 모델을 사용하는 파일의 provider는 openai·gemini·qwen·kt 중 자신의 연결로 맞춥니다. 키·모델 ID는 이전 LLM·프롬프트 과정에서 준비한 설정을 사용합니다.
 
 ## 실행하기
 
@@ -60,3 +60,7 @@ cd part-04/10-call-llm
 질문을 input으로 받고 ask_llm으로 전달하는 llm_demo.py를 작성하세요. SDK 응답에서 모델 ID와 텍스트를 출력하세요.
 
 원본을 한 번 실행한 다음 코드를 바꾸고 다시 실행합니다. [응용 과제](PRACTICE.md)에 바꿀 위치와 완료 조건이 있습니다. Part 마지막에는 [my-app 복습](../REVIEW.md)으로 연결합니다.
+
+## 학습 이동
+
+[이전 단계](../../part-03/REVIEW.md) · [챕터 실행 기록](REVIEW.md) · [다음 실습 또는 Part 통합 복습](../11-answer-and-save/README.md)

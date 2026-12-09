@@ -58,3 +58,7 @@ cd part-02/07-crud-functions
 db.py에 list_titles() 함수를 새로 만들고 제목만 조회해 반환하세요. crud_demo.py에서 호출하세요.
 
 원본을 한 번 실행한 다음 코드를 바꾸고 다시 실행합니다. [응용 과제](PRACTICE.md)에 바꿀 위치와 완료 조건이 있습니다. Part 마지막에는 [my-app 복습](../REVIEW.md)으로 연결합니다.
+
+## 학습 이동
+
+[이전 단계](../06-update-delete/README.md) · [챕터 실행 기록](REVIEW.md) · [다음 실습 또는 Part 통합 복습](../REVIEW.md)

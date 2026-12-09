@@ -55,3 +55,7 @@ item은 자료 한 건입니다. global item은 함수가 바깥 변수를 바�
 ItemInput에 price: int를 추가하세요. create_item과 update_item이 name·price를 함께 저장하도록 수정하고, GET에서 두 값이 나오는지 확인하세요. DELETE 함수는 그대로 사용합니다.
 
 원본을 한 번 실행한 다음 코드를 바꾸고 다시 실행합니다. [응용 과제](PRACTICE.md)에 바꿀 위치와 완료 조건이 있습니다. Part 마지막에는 [my-app 복습](../REVIEW.md)으로 연결합니다.
+
+## 학습 이동
+
+[이전 단계](../01-create-server/README.md) · [챕터 실행 기록](REVIEW.md) · [다음 실습 또는 Part 통합 복습](../03-memory-notes/README.md)

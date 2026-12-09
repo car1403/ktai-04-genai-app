@@ -11,3 +11,7 @@
 | [12 · 상담 조회·선택 API 직접 작성](12-history-and-selection/README.md) | 3시간 |
 
 챕터가 바뀌면 실행 중인 서버를 Ctrl+C로 종료하고 새 챕터 폴더에서 실행합니다. 같은 8000 포트에 두 서버를 켜지 않습니다.
+
+## 이 Part의 진행 순서
+
+[04 Part 첫 실습](10-call-llm/README.md) → 각 챕터 실행·응용·기록 → [my-app 통합 복습](REVIEW.md)

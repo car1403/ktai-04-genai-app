@@ -1,0 +1,8 @@
+body {font-family:system-ui,sans-serif;max-width:850px;margin:32px auto;padding:0 18px;color:#243449;background:#f6f8fb}
+nav {display:flex;gap:16px;flex-wrap:wrap;margin-bottom:24px} a {color:#175ea8}
+section,article {background:white;border:1px solid #ccd8e5;border-radius:10px;padding:18px;margin:16px 0}
+label {display:block;margin:14px 0 6px} input,textarea,select,button {font:inherit;padding:9px}
+input[type=text],textarea {width:100%;box-sizing:border-box} textarea {min-height:110px}
+button {cursor:pointer;margin:8px 8px 0 0} button:disabled {cursor:wait;opacity:.6}
+pre {white-space:pre-wrap;overflow-wrap:anywhere;font:inherit} .status {min-height:24px}
+small {display:block;color:#51657d} h1 {font-size:26px}

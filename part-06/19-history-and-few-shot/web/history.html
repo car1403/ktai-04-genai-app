@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="ko">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>대화 기록과 예제 선택</title><link rel="stylesheet" href="/static/style.css">
+<script src="/static/common.js" defer></script>
+<script src="/static/history.js" defer></script></head>
+<body>
+<!-- a의 href는 FastAPI에서 HTML을 반환하는 주소와 같습니다. -->
+<nav aria-label="화면 이동"><a href="/">처음</a><a href="/memo">메모 CRUD</a><a href="/chat">AI 질문</a><a href="/history">대화 기록·예제 선택</a></nav>
+<main><h1>대화 기록과 예제 선택</h1>
+<section><h2>선택된 예제 확인</h2><label for="example-category">유형</label>
+<select id="example-category"><option>요금</option><option>배송</option><option>계정</option></select>
+<button id="check-examples" type="button">이 유형의 예제 조회</button><pre id="examples"></pre>
+<p>선택한 뒤 AI 질문 화면에서 같은 유형과 ‘선택한 DB 예제 사용’을 고릅니다. 예제가 없으면 0건으로 진행합니다.</p></section><section><button id="refresh" type="button">기록 새로고침</button>
+<p id="status" class="status" aria-live="polite"></p><div id="history-list"></div></section>
+</main></body></html>

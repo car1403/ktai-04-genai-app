@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="ko">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>대화 기록</title><link rel="stylesheet" href="/static/style.css">
+<script src="/static/common.js" defer></script>
+<script src="/static/history.js" defer></script></head>
+<body>
+<!-- a의 href는 FastAPI에서 HTML을 반환하는 주소와 같습니다. -->
+<nav aria-label="화면 이동"><a href="/">처음</a><a href="/chat">AI 질문</a><a href="/history">대화 기록</a></nav>
+<main><h1>대화 기록</h1>
+<section><button id="refresh" type="button">기록 새로고침</button>
+<p id="status" class="status" aria-live="polite"></p><div id="history-list"></div></section>
+</main></body></html>

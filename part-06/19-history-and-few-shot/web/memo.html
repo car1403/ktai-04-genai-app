@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="ko">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>메모 CRUD</title><link rel="stylesheet" href="/static/style.css">
+<script src="/static/common.js" defer></script>
+<script src="/static/notes.js" defer></script></head>
+<body>
+<!-- a의 href는 FastAPI에서 HTML을 반환하는 주소와 같습니다. -->
+<nav aria-label="화면 이동"><a href="/">처음</a><a href="/memo">메모 CRUD</a><a href="/chat">AI 질문</a><a href="/history">대화 기록·예제 선택</a></nav>
+<main><h1>메모 CRUD</h1>
+<section>
+<!-- 입력창의 id를 notes.js에서 찾아 JSON 객체로 만듭니다. -->
+<form id="note-form">
+<label for="title">제목</label><input id="title" type="text" maxlength="100" required>
+<label for="content">내용</label><textarea id="content" maxlength="2000" required></textarea>
+<button id="save-note" type="submit">새 메모 저장</button>
+<button id="cancel-edit" type="button">수정 취소·새 메모</button>
+</form><p id="status" class="status" aria-live="polite"></p>
+</section><section><h2>메모 목록</h2><button id="refresh" type="button">새로고침</button>
+<p id="count"></p><div id="note-list"></div></section>
+</main></body></html>

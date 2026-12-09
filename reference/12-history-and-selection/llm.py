@@ -1,3 +1,4 @@
+# my-app 통합 복습 참고: 함수의 역할과 파일 연결을 주석으로 읽어 봅니다.
 import json
 import os
 from urllib.request import Request, urlopen
@@ -7,6 +8,7 @@ from dotenv import load_dotenv
 load_dotenv()
 
 
+# 프롬프트를 실제 제공사에 보내 model·answer를 반환합니다. DB 저장은 담당하지 않습니다.
 def ask_llm(prompt, provider="openai"):
     if not prompt.strip():
         raise ValueError("모델에 보낼 문장을 입력하세요.")

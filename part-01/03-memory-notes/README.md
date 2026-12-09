@@ -55,3 +55,7 @@ notes는 ID별 딕셔너리입니다. uuid4()는 새 ID를 만들고, 주소의 
 GET /note-count를 새로 작성해 저장된 메모 개수를 {"count": 숫자}로 반환하세요.
 
 원본을 한 번 실행한 다음 코드를 바꾸고 다시 실행합니다. [응용 과제](PRACTICE.md)에 바꿀 위치와 완료 조건이 있습니다. Part 마지막에는 [my-app 복습](../REVIEW.md)으로 연결합니다.
+
+## 학습 이동
+
+[이전 단계](../02-basic-crud/README.md) · [챕터 실행 기록](REVIEW.md) · [다음 실습 또는 Part 통합 복습](../REVIEW.md)

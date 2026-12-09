@@ -19,3 +19,7 @@
 - [llm_demo.py](llm_demo.py)
 - [sql/01-learning-notes.sql](sql/01-learning-notes.sql)
 - [sql/02-chat-logs.sql](sql/02-chat-logs.sql)
+
+## Render 배포
+
+[배포 설정표](../RENDER-DEPLOY.md)에서 이 폴더의 Root Directory와 확인 주소를 봅니다. [requirements.txt](requirements.txt)와 [.python-version](.python-version)을 함께 사용합니다.

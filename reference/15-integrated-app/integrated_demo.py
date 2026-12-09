@@ -1,3 +1,4 @@
+# my-app 통합 복습 참고: 함수의 역할과 파일 연결을 주석으로 읽어 봅니다.
 import json
 from urllib.request import Request, urlopen
 from urllib.error import HTTPError
