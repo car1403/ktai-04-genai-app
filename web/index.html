@@ -18,8 +18,7 @@ h1{font-size:28px}h2{font-size:20px}label{display:block;margin:16px 0 6px}textar
 <select id="provider"><option value="openai">OpenAI</option><option value="gemini">Gemini</option><option value="qwen">Qwen · 로컬</option><option value="kt">KT · 로컬</option></select>
 <label for="question">질문</label>
 <textarea id="question" maxlength="500" required>이번 달 요금이 왜 늘었나요?</textarea>
-<label><input type="checkbox" id="use-default" checked> 유형별 기본 자료 사용</label>
-<label for="evidence">제공 자료 · 직접 입력하려면 위 체크를 해제</label>
+<label for="evidence">제공 자료 · 선택 입력</label>
 <textarea id="evidence" maxlength="4000" placeholder="이번 질문에 사용할 자료를 입력하세요."></textarea>
 <label><input type="checkbox" id="save" checked> Supabase에 상담 기록 저장</label>
 <label><input type="checkbox" id="few-shot"> DB에서 선택한 상담 예시 사용 · 최대 2건 · Part 05</label>
@@ -28,7 +27,7 @@ h1{font-size:28px}h2{font-size:20px}label{display:block;margin:16px 0 6px}textar
 <p id="status" role="status" aria-live="polite"></p>
 <pre id="answer"></pre>
 <button id="retry" hidden>같은 답변 저장 재시도</button>
-<div id="feedback" hidden><span>답변이 도움이 되었나요?</span><button data-helpful="true">도움 됨</button><button data-helpful="false">도움 안 됨</button></div>
+<div id="feedback" hidden><span>이 대화를 다음 질문의 예제로 사용할까요?</span><button data-helpful="true">예제로 선택</button><button data-helpful="false">선택 해제</button></div>
 </section>
 <section><h2>최근 상담</h2><button id="refresh">기록 새로고침</button><p id="history-status" role="status"></p><div id="history"></div></section>
 </main>
@@ -68,7 +67,7 @@ $('form').addEventListener('submit', async event => {
   $('status').textContent = '실제 모델의 답변을 기다리는 중입니다.';
   try {
     const payload = {question: $('question').value, category: $('category').value, provider: $('provider').value, save: $('save').checked, few_shot: $('few-shot').checked};
-    if (!$('use-default').checked) payload.evidence = $('evidence').value;
+    payload.evidence = $('evidence').value;
     showResult(await request('/api/answer', payload));
   } catch (error) {
     if (error.result && error.result.record) showResult(error.result);
@@ -90,7 +89,7 @@ document.querySelectorAll('[data-helpful]').forEach(button => button.addEventLis
   if (!current || !current.saved) return;
   try {
     await request('/api/feedback', {record_id: current.record.id, helpful: button.dataset.helpful === 'true'});
-    $('status').textContent = '피드백을 저장했습니다.';
+    $('status').textContent = '예제 선택을 저장했습니다.';
   } catch (error) { $('status').textContent = error.message; }
 }));
 $('refresh').addEventListener('click', async () => {
@@ -103,7 +102,7 @@ $('refresh').addEventListener('click', async () => {
       const title = document.createElement('strong');
       title.textContent = `${row.category} · ${row.provider} · ${row.status}`;
       const content = document.createElement('pre');
-      content.textContent = `${row.question}\n${row.answer || row.error_message || ''}\n도움 여부: ${row.helpful === null ? '미입력' : row.helpful}`;
+      content.textContent = `${row.question}\n${row.answer || row.error_message || ''}\n예제 선택: ${row.helpful === true ? '선택됨' : '선택 안 함'}`;
       article.append(title, content); $('history').append(article);
     }
     $('history-status').textContent = rows.length ? `${rows.length}건 조회했습니다.` : '저장된 상담이 없습니다.';

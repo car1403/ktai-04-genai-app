@@ -1,51 +1,25 @@
-# 혼자 따라가는 학습 순서
+# 학습 순서와 실행 파일
 
-[전체 목차](README.md) · [환경 준비](SETUP.md)
+[전체 목차](README.md)
 
-## 파일을 읽는 순서
+각 폴더에서 작은 프로그램을 실행·수정한 뒤 Part 마지막에 my-app을 직접 확장합니다. API는 챕터의 app.py, DB·모델 단독 실습은 해당 Python 파일로 시작합니다.
 
-1. 단원의 README.md에서 준비물과 실행 순서를 읽습니다.
-2. example.py를 열어 무엇을 만들거나 바꾸는지 확인하고 실행합니다.
-3. 연결 랩의 practice.py에서 질문·제목·내용 등을 바꿉니다.
-4. 결과를 review.md에 기록한 뒤 solution.py와 비교합니다.
-
-solution.py도 실행하면 실제 작업을 합니다. 모델 단원은 모델 요청이 다시 발생하고, DB 단원은 행이 생성·수정·삭제될 수 있습니다. 코드를 읽어 비교하는 것만으로도 됩니다.
-
-## 어디서 무엇을 실행하나요?
-
-| 단원 | 실행 위치·화면 | FastAPI 서버 | 필요한 설정 |
-|---|---|---|---|
-| 01·02 | Swagger 또는 단원 Python 파일 | 켬 | API 키 없이 가능 |
-| 03 | Supabase 웹, Python 연결 확인 | 없어도 됨 | Supabase URL·서버용 키 |
-| 04 | Python SDK 파일, Table Editor | 없어도 됨 | 같은 DB 설정 |
-| 05 | Swagger 또는 Python HTTP 파일 | 켬 | 같은 DB 설정 |
-| 06 | Swagger 또는 Python HTTP 파일 | 켬 | 실제 모델 하나 |
-| 07~09 | API·웹·Table Editor | 켬 | DB와 실제 모델 |
-| 10~12 | API·웹·비교 결과 파일 | 켬 | DB·모델·선택한 상담 |
-
-Python SDK는 Python이 Supabase에 직접 요청합니다. HTTP 예제는 Python이 내 PC의 FastAPI 서버에 요청하고, 서버가 다음 작업을 합니다. 실행 경로가 다르므로 필요한 준비도 다릅니다.
-
-## 파트를 마칠 때 확인하기
-
-| 파트 | 스스로 확인할 결과 |
+| 챕터 | 이 폴더에서 실행하고 읽을 파일 |
 |---|---|
-| 01 · FastAPI, 6시간 | 메모 생성·조회·수정과 200·201·404·422를 설명 |
-| 02 · Python·DB, 8시간 | Python이 직접 저장한 메모를 Table Editor에서 같은 ID로 확인 |
-| 03 · FastAPI·DB, 6시간 | 같은 테이블을 API로 생성·조회·수정·삭제하고 HTTP 상태 확인 |
-| 04 · FastAPI·LLM·저장, 10시간 | 실제 답변·저장 성공 여부를 구분하고 기록·피드백 조회 |
-| 05 · DB few-shot, 10시간 | DB에서 선택한 상담의 ID·포함 개수와 두 요청 결과 확인 |
+| [01 · app.py부터 첫 서버 만들기](part-01/01-create-server/README.md) | `app.py` |
+| [02 · 자료 한 건으로 CRUD 함수 작성](part-01/02-basic-crud/README.md) | `app.py` |
+| [03 · 여러 메모를 ID로 다루는 CRUD](part-01/03-memory-notes/README.md) | `app.py` |
+| [04 · Supabase 설정과 연결 코드 작성](part-02/04-supabase-setup/README.md) | `db.py` · `connect_demo.py` · `sql/01-learning-notes.sql` |
+| [05 · Python으로 생성·조회 프로그램 작성](part-02/05-create-read/README.md) | `db.py` · `crud_create.py` · `crud_read.py` |
+| [06 · Python으로 수정·삭제 프로그램 작성](part-02/06-update-delete/README.md) | `db.py` · `crud_update.py` · `crud_delete.py` |
+| [07 · 작성한 CRUD를 함수로 정리](part-02/07-crud-functions/README.md) | `db.py` · `crud_demo.py` |
+| [08 · 내 FastAPI에 DB CRUD 연결](part-03/08-db-api/README.md) | `app.py` · `db.py` |
+| [09 · 입력 검사와 없는 데이터 처리 작성](part-03/09-input-and-errors/README.md) | `app.py` · `db.py` |
+| [10 · 실제 모델 호출 함수 직접 작성](part-04/10-call-llm/README.md) | `llm.py` · `llm_demo.py` |
+| [11 · 질문 API와 상담 저장 연결](part-04/11-answer-and-save/README.md) | `app.py` · `db.py` · `llm.py` · `chat_store.py` · `sql/02-chat-logs.sql` |
+| [12 · 상담 조회·선택 API 직접 작성](part-04/12-history-and-selection/README.md) | `app.py` · `db.py` · `llm.py` · `chat_store.py` |
+| [13 · 선택한 DB 기록 조회 코드 작성](part-05/13-load-examples/README.md) | `db.py` · `few_shot.py` · `example_demo.py` |
+| [14 · 반복문으로 예시·질문 구성](part-05/14-build-few-shot/README.md) | `db.py` · `llm.py` · `few_shot.py` · `prompt_demo.py` |
+| [15 · 내 앱으로 전체 기능 연결](part-05/15-integrated-app/README.md) | `app.py` · `db.py` · `llm.py` · `chat_store.py` · `few_shot.py` · `integrated_demo.py` · `web/index.html` |
 
-총 40시간, 5파트, 12단원입니다. Part 01 임시 메모는 서버를 재시작하면 사라집니다. Part 02 이후 Supabase에 저장한 기록은 서버를 재시작해도 남습니다.
-
-## 40시간에 포함되는 실습
-
-새 기능을 추가하기보다 같은 기능을 직접 입력·수정·재실행하는 시간을 확보합니다. Supabase 설정과 API·DB 통합은 한 단계씩 결과를 확인합니다. 실제 모델 요청은 필요한 경우에만 다시 실행하고, 기록 조회·저장 재시도는 모델 재호출과 구분합니다.
-
-## 막혔을 때 확인 순서
-
-1. 실행하려던 파일과 단원 번호를 확인합니다.
-2. 해당 단원에 서버·DB·모델 중 무엇이 필요한지 위 표를 봅니다.
-3. [환경 준비의 문제 해결](SETUP.md#문제가-생기면)을 확인합니다.
-4. 질문할 때 실행 파일·입력·오류 문구·기대한 결과를 적습니다. 키 값은 지웁니다.
-
-기본 과정의 대화 저장은 질문·답변 한 쌍입니다. Part 05는 선택한 과거 상담을 답변 방법의 예시로 사용합니다. 같은 사용자의 여러 차례 대화를 이어 기억하는 기능은 선택 확장입니다. 05에서는 문서를 검색해 근거를 제공하는 RAG를 배웁니다.
+설정은 과정 최상위의 .venv·.env를 함께 사용합니다. 챕터의 Python 파일은 자체적으로 준비되어 있지만 DB 테이블과 기록은 앞 실습에서 만든 것을 이어 씁니다.

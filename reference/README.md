@@ -1,0 +1,21 @@
+# my-app 통합 참고 코드
+
+[전체 목차](../README.md)
+
+수업의 기본 실행 코드는 각 part의 챕터 폴더에 있습니다. 이곳은 직접 작성한 my-app의 통합 위치를 비교하는 자료입니다.
+
+- [01 · app.py부터 첫 서버 만들기](01-create-server/README.md)
+- [02 · 자료 한 건으로 CRUD 함수 작성](02-basic-crud/README.md)
+- [03 · 여러 메모를 ID로 다루는 CRUD](03-memory-notes/README.md)
+- [04 · Supabase 설정과 연결 코드 작성](04-supabase-setup/README.md)
+- [05 · Python으로 생성·조회 프로그램 작성](05-create-read/README.md)
+- [06 · Python으로 수정·삭제 프로그램 작성](06-update-delete/README.md)
+- [07 · 작성한 CRUD를 함수로 정리](07-crud-functions/README.md)
+- [08 · 내 FastAPI에 DB CRUD 연결](08-db-api/README.md)
+- [09 · 입력 검사와 없는 데이터 처리 작성](09-input-and-errors/README.md)
+- [10 · 실제 모델 호출 함수 직접 작성](10-call-llm/README.md)
+- [11 · 질문 API와 상담 저장 연결](11-answer-and-save/README.md)
+- [12 · 상담 조회·선택 API 직접 작성](12-history-and-selection/README.md)
+- [13 · 선택한 DB 기록 조회 코드 작성](13-load-examples/README.md)
+- [14 · 반복문으로 예시·질문 구성](14-build-few-shot/README.md)
+- [15 · 내 앱으로 전체 기능 연결](15-integrated-app/README.md)

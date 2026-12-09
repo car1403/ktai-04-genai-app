@@ -9,6 +9,7 @@ alter table public.learning_notes enable row level security;
 revoke all on public.learning_notes from anon, authenticated;
 grant select, insert, update, delete on public.learning_notes to service_role;
 
+
 create table if not exists public.ktai_chat_logs (
     id uuid primary key,
     question text not null,

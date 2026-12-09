@@ -1,16 +1,13 @@
-# FastAPI·Swagger·임시 CRUD · 6시간
+# Part 01 · FastAPI와 메모리 CRUD · 6시간
 
-[전체 목차](../README.md) · [환경 준비](../SETUP.md)
+[전체 목차](../README.md) · [Part 통합 복습](REVIEW.md)
 
-DB와 모델 없이 FastAPI 요청·응답을 익힙니다. Swagger에서 임시 메모를 생성·조회·수정하고 입력 오류를 확인합니다.
+각 챕터 폴더에 실행 코드가 있습니다. 실행 → 코드 읽기 → 직접 수정 → 응용 후, Part 마지막에 my-app을 확장합니다. 아래 시간에 실습과 복습을 포함합니다.
 
-| 단원 | 먼저 실행 | 직접 해 보기 | 시간 |
-|---|---|---|---|
-| [01. FastAPI 첫 실행·메모리 POST·GET·PUT](01-first-api/README.md) | [예제](01-first-api/example.py) | [실습](labs/01-first-api/README.md) | 3시간 |
-| [02. 질문 받기와 입력 검사](02-question-input/README.md) | [예제](02-question-input/example.py) | [실습](labs/02-question-input/README.md) | 3시간 |
+| 챕터 | 시간 |
+|---|---|
+| [01 · app.py부터 첫 서버 만들기](01-create-server/README.md) | 1시간 |
+| [02 · 자료 한 건으로 CRUD 함수 작성](02-basic-crud/README.md) | 2시간 |
+| [03 · 여러 메모를 ID로 다루는 CRUD](03-memory-notes/README.md) | 3시간 |
 
-단원 설명 → example.py → 실습 practice.py → 기록 review.md → 답안 solution.py 순서로 사용합니다. 실행 전 각 단원의 서버·DB·모델 준비를 확인합니다.
-
-## 충분히 연습할 부분
-
-서버 실행, Swagger 요청 작성, 메모 생성·조회·수정, 입력 오류 수정을 반복합니다.
+챕터가 바뀌면 실행 중인 서버를 Ctrl+C로 종료하고 새 챕터 폴더에서 실행합니다. 같은 8000 포트에 두 서버를 켜지 않습니다.

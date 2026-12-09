@@ -1,17 +1,13 @@
-# DB 상담 기록 기반 few-shot · 10시간
+# Part 05 · DB 예제로 Few-shot 만들기 · 10시간
 
-[전체 목차](../README.md) · [환경 준비](../SETUP.md)
+[전체 목차](../README.md) · [Part 통합 복습](REVIEW.md)
 
-같은 문의 유형·응답 성공·도움 됨 조건의 DB 기록을 최대 두 건 조회해 답변 방법의 예시로 사용합니다. 임베딩·pgvector 없이 실제 결과를 비교합니다.
+각 챕터 폴더에 실행 코드가 있습니다. 실행 → 코드 읽기 → 직접 수정 → 응용 후, Part 마지막에 my-app을 확장합니다. 아래 시간에 실습과 복습을 포함합니다.
 
-| 단원 | 먼저 실행 | 직접 해 보기 | 시간 |
-|---|---|---|---|
-| [10. 선택한 상담 기록을 예시로 사용](10-few-shot-data/README.md) | [예제](10-few-shot-data/example.py) | [실습](labs/10-few-shot-data/README.md) | 3시간 |
-| [11. 예시 적용 전후 비교](11-compare-few-shot/README.md) | [예제](11-compare-few-shot/example.py) | [실습](labs/11-compare-few-shot/README.md) | 3시간 |
-| [12. 통합 실행 실습](12-integrated-demo/README.md) | [예제](12-integrated-demo/example.py) | [실습](labs/12-integrated-demo/README.md) | 4시간 |
+| 챕터 | 시간 |
+|---|---|
+| [13 · 선택한 DB 기록 조회 코드 작성](13-load-examples/README.md) | 3시간 |
+| [14 · 반복문으로 예시·질문 구성](14-build-few-shot/README.md) | 3시간 |
+| [15 · 내 앱으로 전체 기능 연결](15-integrated-app/README.md) | 4시간 |
 
-단원 설명 → example.py → 실습 practice.py → 기록 review.md → 답안 solution.py 순서로 사용합니다. 실행 전 각 단원의 서버·DB·모델 준비를 확인합니다.
-
-## 충분히 연습할 부분
-
-선택한 DB 기록을 조회·포함하고 두 요청을 관찰한 뒤 전체 기능을 처음부터 연결합니다.
+챕터가 바뀌면 실행 중인 서버를 Ctrl+C로 종료하고 새 챕터 폴더에서 실행합니다. 같은 8000 포트에 두 서버를 켜지 않습니다.

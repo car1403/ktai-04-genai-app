@@ -1,10 +1,11 @@
-# 선택 확장
+# 응용과 통합 복습
 
-[목차](README.md)
+[전체 목차](README.md)
 
-- 저장 기록 검색·선택 삭제 기능을 직접 추가합니다.
-- 로그인과 사용자별 RLS를 연결합니다.
-- 여러 메시지를 묶어 대화 이력으로 확장합니다.
-- Redis 캐시를 추가하고 이전 답변과 실제 새 응답을 구분합니다.
+각 챕터의 PRACTICE.md에서 실행 코드에 작은 기능을 추가합니다. 이어 각 Part의 REVIEW.md에서 my-app에 통합합니다.
 
-기본 완료는 실제 모델 호출·상담 저장·조회·기록 선택·예시 재사용입니다. AI 도구는 필요한 코드 설명·오류 힌트에 선택적으로 사용합니다.
+- [Part 01 복습](part-01/REVIEW.md): 내 메모 API
+- [Part 02 복습](part-02/REVIEW.md): DB CRUD 함수
+- [Part 03 복습](part-03/REVIEW.md): API와 DB 연결
+- [Part 04 복습](part-04/REVIEW.md): 실제 모델과 대화 저장
+- [Part 05 복습](part-05/REVIEW.md): DB Few-shot 연결

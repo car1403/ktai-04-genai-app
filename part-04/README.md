@@ -1,18 +1,13 @@
-# FastAPI와 실제 LLM 연동 · 10시간
+# Part 04 · 실제 LLM과 대화 저장 · 10시간
 
-[전체 목차](../README.md) · [환경 준비](../SETUP.md)
+[전체 목차](../README.md) · [Part 통합 복습](REVIEW.md)
 
-실제 모델에 질문하고 응답을 받은 뒤 Supabase에 질문·답변을 저장합니다. 웹에서 기록과 피드백을 확인해 다음 파트의 예시를 준비합니다.
+각 챕터 폴더에 실행 코드가 있습니다. 실행 → 코드 읽기 → 직접 수정 → 응용 후, Part 마지막에 my-app을 확장합니다. 아래 시간에 실습과 복습을 포함합니다.
 
-| 단원 | 먼저 실행 | 직접 해 보기 | 시간 |
-|---|---|---|---|
-| [06. 실제 LLM 연결](06-real-llm/README.md) | [예제](06-real-llm/example.py) | [실습](labs/06-real-llm/README.md) | 3시간 |
-| [07. 질문·답변 저장과 조회](07-prompt-and-storage/README.md) | [예제](07-prompt-and-storage/example.py) | [실습](labs/07-prompt-and-storage/README.md) | 3시간 |
-| [08. 웹 상담·기록 확인](08-browser-ui/README.md) | [예제](08-browser-ui/example.py) | [실습](labs/08-browser-ui/README.md) | 3시간 |
-| [09. 예시로 사용할 기록 선택](09-feedback/README.md) | [예제](09-feedback/example.py) | [실습](labs/09-feedback/README.md) | 1시간 |
+| 챕터 | 시간 |
+|---|---|
+| [10 · 실제 모델 호출 함수 직접 작성](10-call-llm/README.md) | 3시간 |
+| [11 · 질문 API와 상담 저장 연결](11-answer-and-save/README.md) | 4시간 |
+| [12 · 상담 조회·선택 API 직접 작성](12-history-and-selection/README.md) | 3시간 |
 
-단원 설명 → example.py → 실습 practice.py → 기록 review.md → 답안 solution.py 순서로 사용합니다. 실행 전 각 단원의 서버·DB·모델 준비를 확인합니다.
-
-## 충분히 연습할 부분
-
-모델 연결, 질문·답변 저장, 웹 요청, 저장 재시도와 기록 선택을 단계별로 실행합니다.
+챕터가 바뀌면 실행 중인 서버를 Ctrl+C로 종료하고 새 챕터 폴더에서 실행합니다. 같은 8000 포트에 두 서버를 켜지 않습니다.
